@@ -9,4 +9,3 @@ What I focus on:
 - Price action and candlestick patterns
 - Risk management
 
-I share trading content as Suno Shah FX.
